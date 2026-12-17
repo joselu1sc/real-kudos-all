@@ -1,0 +1,78 @@
+<!-- Sanitized from the real /dashboard on 2026-12-17: structure, data-testid and hrefs kept;
+     names, ids, text and class hashes replaced. -->
+<div class="feature-feed">
+  <!-- 1. Solo activity, no kudos from you yet -->
+  <div id="feed-entry-1"><div data-testid="web-feed-entry" class="Card_feedEntry__x">
+    <div data-testid="entry-header">
+      <a data-testid="owners-name" href="/athletes/501">Ana Test</a>
+      <time data-testid="date_at_time">Today at 6:57 AM</time>
+    </div>
+    <div data-testid="activity_entry_container"><h3 data-testid="activity_name"><a href="/activities/1001">Morning Run</a></h3></div>
+    <div data-testid="entry-images"><a href="/activities/1001?tab=map"><img data-testid="map" alt=""></a></div>
+    <div data-testid="kudos_comments_container">
+      <button data-testid="kudos_button" type="button" title="Be the first to give kudos!"><svg data-testid="unfilled_kudos"></svg></button>
+      <button data-testid="comment_button" type="button"></button>
+    </div>
+  </div></div>
+
+  <!-- 2. Solo activity you already gave kudos to -->
+  <div id="feed-entry-2"><div data-testid="web-feed-entry">
+    <div data-testid="entry-header"><a data-testid="owners-name" href="/athletes/502">Bruno Test</a></div>
+    <div data-testid="activity_entry_container"><a href="/activities/1002">Ride</a></div>
+    <a href="/activities/1002/segments/777">Segment</a>
+    <div data-testid="kudos_comments_container">
+      <button data-testid="kudos_button" type="button"><svg data-testid="filled_kudos"></svg></button>
+    </div>
+  </div></div>
+
+  <!-- 3. Group activity: one block per person you follow, each with its own kudos button -->
+  <div id="feed-entry-3"><div data-testid="web-feed-entry">
+    <div class="EntryHeader_entryHeader__x"><svg data-testid="activity_icon"></svg><time data-testid="date_at_time">Yesterday</time></div>
+    <div data-testid="entry-images"><a href="/activities/2002"><img data-testid="map" alt=""></a></div>
+    <ul>
+      <li><div>
+        <a data-testid="owners-name" href="/athletes/9000">Viewer Me</a>
+        <div data-testid="activity_entry_container"><a href="/activities/2001">Group run</a></div>
+        <a href="/activities/2001/segments/1">seg</a>
+        <div data-testid="kudos_comments_container"><button data-testid="kudos_button" type="button"><svg data-testid="unfilled_kudos"></svg></button></div>
+      </div></li>
+      <li><div>
+        <a data-testid="owners-name" href="/athletes/601">Carla Test</a>
+        <div data-testid="activity_entry_container"><a href="/activities/2002">Group run</a></div>
+        <div data-testid="kudos_comments_container"><button data-testid="kudos_button" type="button"><svg data-testid="unfilled_kudos"></svg></button></div>
+      </div></li>
+      <li><div>
+        <a data-testid="owners-name" href="/athletes/602">Dani Test</a>
+        <div data-testid="activity_entry_container"><a href="/activities/2003">Group run</a></div>
+        <div data-testid="kudos_comments_container"><button data-testid="kudos_button" type="button"><svg data-testid="filled_kudos"></svg></button></div>
+      </div></li>
+    </ul>
+  </div></div>
+
+  <!-- 4. Club post: has a kudos button but no activity -->
+  <div id="feed-entry-4"><div data-testid="web-feed-entry">
+    <a data-testid="owners-name" href="/clubs/88">Riverside Runners</a>
+    <a href="/clubs/88/posts/3001">Saturday social run moves to 9:00</a>
+    <div data-testid="kudos_comments_container"><button data-testid="kudos_button" type="button"><svg data-testid="unfilled_kudos"></svg></button></div>
+  </div></div>
+
+  <!-- 5. Athlete post -->
+  <div id="feed-entry-5"><div data-testid="web-feed-entry">
+    <a data-testid="owners-name" href="/athletes/503">Eva Test</a>
+    <a data-testid="post-details-url" href="/athletes/503/posts/3002">New shoes!</a>
+    <div data-testid="kudos_comments_container"><button data-testid="kudos_button" type="button"><svg data-testid="unfilled_kudos"></svg></button></div>
+  </div></div>
+
+  <!-- 6. Club / challenge card: no kudos button -->
+  <div id="feed-entry-6"><div data-testid="web-feed-entry">
+    <div data-testid="group-header"><a href="https://www.strava.com/clubs/89">Join the December challenge</a></div>
+    <a href="/athletes/504">Fran Test</a>
+  </div></div>
+
+  <!-- 7. Your own solo activity -->
+  <div id="feed-entry-7"><div data-testid="web-feed-entry">
+    <a data-testid="owners-name" href="/athletes/9000">Viewer Me</a>
+    <div data-testid="activity_entry_container"><a href="/activities/1003">Evening Run</a></div>
+    <div data-testid="kudos_comments_container"><button data-testid="kudos_button" type="button"><svg data-testid="unfilled_kudos"></svg></button></div>
+  </div></div>
+</div>

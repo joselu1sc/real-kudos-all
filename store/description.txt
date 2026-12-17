@@ -1,0 +1,20 @@
+Follow lots of active people? Strava only lets one account give so many kudos per hour, so "kudo all" tools lose everyone past the limit.
+
+Real Kudos All remembers instead:
+
+• It notes every activity in your feed you haven't given kudos to yet, and shows how many are pending at the top of your Dashboard.
+• One button, Give kudos: it looks a little further back in your feed, then gives kudos to as many as fit in this hour, favourites first, then the newest.
+• When the hour is used up, it shows "More kudos in 22 min". Come back and click again; nobody is lost.
+• Only workouts: athlete posts, club posts, challenges and your own activities are skipped.
+• Star your favourite athletes so they always get kudos first.
+• Activities older than 7 days drop off the list (you can change this).
+
+Built to stay gentle:
+• No scrolling needed: when you open the Dashboard it reads a few older feed pages (you can turn this off).
+• Kudos are only sent when you click. No background sending, no timers.
+• Kudos go out one at a time, 2–5 seconds apart, under an hourly number you choose (10–100).
+• If Strava pushes back, it stops right away, keeps your list and pauses for an hour (24 hours if it happens again).
+
+Privacy: no account, no tracking, no analytics. Your list stays in your browser. The extension only talks to strava.com, with the session you're already logged in with.
+
+Not affiliated with, endorsed by or sponsored by Strava, Inc. "Strava" is a trademark of Strava, Inc., used only to say which site the extension works with. Strava's Terms of Service restrict automated access; you are responsible for using this extension in line with Strava's terms.

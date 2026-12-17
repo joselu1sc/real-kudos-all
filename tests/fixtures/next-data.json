@@ -1,0 +1,84 @@
+{
+  "props": {
+    "pageProps": {
+      "dashboardData": {
+        "feedType": "following",
+        "currentAthlete": { "id": "9000", "firstName": "Viewer" },
+        "feed": {
+          "pagination": { "hasMore": true },
+          "entries": [
+            {
+              "entity": "Activity",
+              "viewingAthlete": { "id": "9000" },
+              "cursorData": { "updated_at": 1797491326, "rank": 1797494040928 },
+              "activity": {
+                "id": "1001", "type": "Run", "startDate": "2026-12-17T05:57:06Z", "ownedByCurrentAthlete": false,
+                "athlete": { "athleteId": "501", "athleteName": "Ana Test" },
+                "kudosAndComments": { "canKudo": true, "hasKudoed": false, "kudosCount": 0 }
+              }
+            },
+            {
+              "entity": "Activity",
+              "viewingAthlete": { "id": "9000" },
+              "cursorData": { "updated_at": 1797493307, "rank": 1797494015745 },
+              "activity": {
+                "id": "1002", "type": "Ride", "startDate": "2026-12-17T04:00:00Z", "ownedByCurrentAthlete": false,
+                "athlete": { "athleteId": "502", "athleteName": "Bruno Test" },
+                "kudosAndComments": { "canKudo": false, "hasKudoed": true, "kudosCount": 4 }
+              }
+            },
+            {
+              "entity": "Activity",
+              "viewingAthlete": { "id": "9000" },
+              "cursorData": { "updated_at": 1797443195, "rank": 1797493993125 },
+              "activity": {
+                "id": "1003", "type": "Run", "startDate": "2026-12-16T18:00:00Z", "ownedByCurrentAthlete": true,
+                "athlete": { "athleteId": "9000", "athleteName": "Viewer Me" },
+                "kudosAndComments": { "canKudo": false, "hasKudoed": false, "kudosCount": 9 }
+              }
+            },
+            {
+              "entity": "GroupActivity",
+              "viewingAthlete": { "id": "9000" },
+              "cursorData": { "updated_at": 1797405167, "rank": 1797493967407 },
+              "rowData": {
+                "entity": "GroupActivity",
+                "start_date_local": "2026-12-16T17:10:23Z",
+                "activities": [
+                  { "entity": "Activity", "activity_id": 2001, "activity_id_str": "2001", "athlete_id_str": "9000", "athlete_name": "Viewer Me", "type": "Run", "start_date": "2026-12-16T16:10:23Z", "owned_by_current_athlete": true, "can_kudo": false, "has_kudoed": false },
+                  { "entity": "Activity", "activity_id": 2002, "activity_id_str": "2002", "athlete_id_str": "601", "athlete_name": "Carla Test", "type": "Run", "start_date": "2026-12-16T16:11:00Z", "owned_by_current_athlete": false, "can_kudo": true, "has_kudoed": false },
+                  { "entity": "Activity", "activity_id": 2003, "activity_id_str": "2003", "athlete_id_str": "602", "athlete_name": "Dani Test", "type": "Run", "start_date": "2026-12-16T16:12:00Z", "owned_by_current_athlete": false, "can_kudo": false, "has_kudoed": true }
+                ]
+              },
+              "kudosAndComments": {}
+            },
+            {
+              "entity": "Post",
+              "viewingAthlete": { "id": "9000" },
+              "cursorData": { "updated_at": 1797489575, "rank": 1797493941688 },
+              "post": { "id": "3001", "athlete": { "athleteId": "503" }, "kudosAndComments": { "canKudo": true } },
+              "activity": { "id": "3999", "kudosAndComments": { "canKudo": true } }
+            },
+            {
+              "entity": "Club",
+              "viewingAthlete": { "id": "9000" },
+              "cursorData": { "updated_at": 1797491578, "rank": 1797493684510 },
+              "rowData": { "activities": [{ "activity_id_str": "4001", "can_kudo": true }] }
+            },
+            {
+              "entity": "Challenge",
+              "viewingAthlete": { "id": "9000" },
+              "cursorData": { "updated_at": 1797481809, "rank": 1797493218984 },
+              "activity": { "id": "5001", "kudosAndComments": { "canKudo": true } }
+            },
+            {
+              "entity": "SuggestedAthletes",
+              "viewingAthlete": { "id": "9000" },
+              "cursorData": { "updated_at": 1797436660, "rank": 1797493208519 }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

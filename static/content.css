@@ -1,0 +1,129 @@
+/* Real Kudos All. Every rule is scoped to kq- classes.
+   #c2410c keeps white-on-orange and orange-on-white text at 5.2:1 (WCAG AA). */
+.kq-bar, .kq-settings, .kq-btn, .kq-status {
+  --kq-orange: #c2410c;
+  --kq-orange-dark: #9a3412;
+  --kq-tint: #fff4ec;
+  --kq-ink: #1f2937;
+  --kq-muted: #4b5563;
+  --kq-line: #e5e7eb;
+}
+
+/* ---- the bar at the top of the feed ---- */
+.kq-bar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  box-sizing: border-box;
+  margin: 0 0 16px;
+  padding: 12px 16px;
+  background: #fff;
+  border: 2px solid var(--kq-orange);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(17, 24, 39, 0.08);
+  color: var(--kq-ink);
+  font-size: 14px;
+  line-height: 1.4;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.kq-row { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.kq-logo { display: inline-flex; flex: none; width: 36px; height: 36px; }
+.kq-logo svg { width: 100%; height: 100%; display: block; }
+.kq-count { display: flex; flex-direction: column; }
+.kq-num { font-size: 24px; font-weight: 700; line-height: 1.1; color: #111827; }
+.kq-sub { font-size: 12px; font-weight: 600; color: var(--kq-muted); }
+.kq-budget { display: flex; flex-direction: column; gap: 6px; min-width: 160px; flex: 1 1 160px; }
+.kq-budget-text { font-size: 13px; color: #374151; }
+.kq-meter { height: 6px; border-radius: 999px; background: #fde7d6; overflow: hidden; }
+.kq-meter-fill { height: 6px; width: 0; border-radius: 999px; background: var(--kq-orange); }
+.kq-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+
+/* ---- buttons ---- */
+.kq-btn {
+  box-sizing: border-box;
+  min-height: 40px;
+  min-width: 40px;
+  padding: 0 16px;
+  border: 1px solid #9ca3af;
+  border-radius: 4px;
+  background: #fff;
+  color: var(--kq-ink);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+}
+.kq-btn:focus-visible, .kq-star:focus-visible, .kq-settings input:focus-visible, .kq-settings select:focus-visible {
+  outline: 2px solid var(--kq-orange-dark);
+  outline-offset: 2px;
+}
+.kq-btn[hidden], .kq-panel[hidden], .kq-status:empty { display: none !important; }
+.kq-main { background: var(--kq-orange); border-color: var(--kq-orange); color: #fff; }
+.kq-main:hover:not(:disabled) { background: var(--kq-orange-dark); border-color: var(--kq-orange-dark); }
+.kq-main:disabled { background: var(--kq-tint); border-color: #fdba74; color: var(--kq-orange-dark); cursor: default; }
+.kq-btn-plain:hover:not(:disabled) { background: #f9fafb; }
+.kq-gear { padding: 0; display: inline-flex; align-items: center; justify-content: center; color: var(--kq-muted); }
+.kq-ready { animation: kq-pulse 1.8s ease-out infinite; }
+.kq-ready:hover, .kq-ready:focus-visible { animation: none; }
+@keyframes kq-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(249, 115, 22, 0.6); }
+  70% { box-shadow: 0 0 0 10px rgba(249, 115, 22, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(249, 115, 22, 0); }
+}
+@media (prefers-reduced-motion: reduce) { .kq-ready { animation: none !important; } }
+
+.kq-status {
+  margin: 0;
+  padding: 8px 12px;
+  border-radius: 4px;
+  background: #f9fafb;
+  color: #374151;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.kq-status.kq-warn { background: var(--kq-tint); color: #7c2d12; }
+
+.kq-show { display: none; }
+
+/* Folded bar: one small line that scrolls away with the page. */
+.kq-bar.kq-mini { position: static; padding: 6px 12px; gap: 0; border-width: 1px; box-shadow: none; }
+.kq-mini .kq-row { gap: 12px; }
+.kq-mini .kq-logo { width: 24px; height: 24px; }
+.kq-mini .kq-count { flex-direction: row; align-items: baseline; gap: 6px; flex: 1 1 auto; }
+.kq-mini .kq-num { font-size: 16px; }
+.kq-mini .kq-budget, .kq-mini .kq-status, .kq-mini .kq-panel,
+.kq-mini .kq-main, .kq-mini .kq-gear, .kq-mini .kq-hide { display: none !important; }
+.kq-mini .kq-show { display: inline-flex; align-items: center; }
+.kq-mini .kq-btn { min-height: 32px; }
+
+.kq-panel { border-top: 1px solid var(--kq-line); padding-top: 12px; }
+
+/* ---- settings (bar panel and popup) ---- */
+.kq-settings { display: flex; flex-direction: column; gap: 16px; color: var(--kq-ink); font-size: 14px; }
+.kq-field { display: flex; flex-direction: column; gap: 6px; }
+.kq-label { font-weight: 600; color: #111827; }
+.kq-help { margin: 0; font-size: 12px; line-height: 1.5; color: var(--kq-muted); }
+.kq-range { accent-color: var(--kq-orange); min-height: 32px; }
+.kq-select { min-height: 40px; max-width: 200px; border: 1px solid #9ca3af; border-radius: 4px; padding: 0 8px; font: inherit; background: #fff; color: var(--kq-ink); }
+.kq-check { display: flex; gap: 10px; align-items: flex-start; }
+.kq-check input { width: 18px; height: 18px; margin: 2px 0 0; accent-color: var(--kq-orange); }
+.kq-settings .kq-btn { align-self: flex-start; }
+.kq-favs { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+.kq-fav { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+
+.kq-star {
+  width: 40px; height: 40px; flex: none;
+  display: inline-flex; align-items: center; justify-content: center;
+  border: none; border-radius: 4px; background: none; cursor: pointer;
+  color: #6b7280; padding: 0;
+}
+.kq-star svg { fill: none; }
+.kq-star.kq-on { color: var(--kq-orange); }
+.kq-star.kq-on svg { fill: var(--kq-orange); }
+.kq-star:hover { background: #f3f4f6; }
+
+/* Strava's kudos button after we sent kudos (React may redraw it on its own later). */
+button.kq-given svg { color: #c2410c; fill: #c2410c; }

@@ -1,0 +1,20 @@
+¿Sigues a mucha gente activa? Strava solo deja dar cierto número de kudos por hora desde una cuenta, así que las herramientas de "kudos a todos" pierden a todos los que pasan del límite.
+
+Real Kudos All, en cambio, se acuerda:
+
+• Anota cada actividad de tu feed a la que aún no has dado kudos y muestra cuántas quedan pendientes arriba de tu Dashboard.
+• Un botón, Dar kudos: busca un poco más atrás en tu feed y da kudos a tantas como quepan en esta hora, primero a tus favoritos y luego a las más recientes.
+• Cuando se acaba la hora, muestra "Más kudos en 22 min". Vuelve y haz clic otra vez; nadie se queda sin kudos.
+• Solo entrenamientos: se ignoran publicaciones de atletas y clubes, retos y tus propias actividades.
+• Marca a tus atletas favoritos con una estrella para que siempre reciban kudos primero.
+• Las actividades de más de 7 días salen de la lista (puedes cambiarlo).
+
+Pensada para ir con calma:
+• No hace falta bajar: al abrir el Dashboard lee algunas páginas anteriores del feed (puedes desactivarlo).
+• Los kudos solo se envían cuando haces clic. Nada en segundo plano, sin temporizadores.
+• Los kudos salen de uno en uno, con 2–5 segundos entre ellos, por debajo de un número por hora que tú eliges (10–100).
+• Si Strava pone pegas, se detiene al momento, guarda tu lista y hace una pausa de una hora (24 horas si vuelve a pasar).
+
+Privacidad: sin cuenta, sin seguimiento, sin analíticas. Tu lista se queda en tu navegador. La extensión solo habla con strava.com, con la sesión que ya tienes abierta.
+
+No está afiliada, respaldada ni patrocinada por Strava, Inc. "Strava" es una marca de Strava, Inc., usada solo para indicar con qué sitio funciona la extensión. Los Términos de Servicio de Strava restringen el acceso automatizado; eres responsable de usar esta extensión de acuerdo con los términos de Strava.

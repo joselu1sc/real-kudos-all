@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Real Kudos All</title>
+<link rel="stylesheet" href="content.css">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header class="kq-head">
+  <span id="logo" class="kq-logo" aria-hidden="true"></span>
+  <div class="kq-head-text">
+    <h1 id="title" class="kq-title"></h1>
+    <span id="counts" class="kq-counts"></span>
+  </div>
+</header>
+<div class="kq-actions-pop">
+  <button id="give" type="button" class="kq-btn kq-main" disabled></button>
+  <button id="stop" type="button" class="kq-btn kq-btn-plain" hidden></button>
+</div>
+<p id="status" class="kq-status" role="status" aria-live="polite"></p>
+<div role="tablist" class="kq-tabs">
+  <button id="tab-queue" type="button" role="tab" aria-selected="true" aria-controls="panel-queue" class="kq-tab"></button>
+  <button id="tab-settings" type="button" role="tab" aria-selected="false" aria-controls="panel-settings" class="kq-tab"></button>
+</div>
+<section id="panel-queue" role="tabpanel" aria-labelledby="tab-queue">
+  <p id="order" class="kq-note"></p>
+  <ol id="list" class="kq-list"></ol>
+  <p id="more" class="kq-note" hidden></p>
+</section>
+<section id="panel-settings" role="tabpanel" aria-labelledby="tab-settings" class="kq-pad" hidden></section>
+<script src="popup.js"></script>
+</body>
+</html>

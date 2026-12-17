@@ -1,0 +1,1 @@
+Keeps a list of Strava feed activities you haven't given kudos to and lets you send them in small batches. On the Strava Dashboard it shows how many are pending and one "Give kudos" button; each click sends up to a self-imposed hourly number, one at a time, and stops on any sign of limiting. Kudos are only sent when the user clicks.
