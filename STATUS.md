@@ -17,7 +17,7 @@
 - [ ] Give one real round (try Kudos per hour = 10 first). In DevTools note the kudo POST
       response body and update `docs/strava-findings.md` §5 / `blockedReason()` if needed.
 - [ ] Screenshots (fake names), `npm run icons` for `store/logo-300.png`.
-- [ ] Create the GitHub repo (assumed `joselu1sc/real-kudos-all`), enable Pages from `/docs`.
+- [x] GitHub repo https://github.com/joselu1sc/real-kudos-all, Pages from `/docs`: https://joselu1sc.github.io/real-kudos-all/ (privacy policy at `/privacy-policy/`).
 - [ ] Submit to both stores with `store/listing.md`.
 
 ## Shipping a new version

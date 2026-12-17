@@ -1,7 +1,7 @@
 # Chrome Web Store: copy-paste fields for Real Kudos All
 
 Package: `release/real-kudos-all-chrome-0.1.0.zip` (already uploaded).
-Save as draft only. Don't click "Submit for review" until screenshots and the privacy-policy URL exist.
+Save as draft. Everything the stores need is ready; submitting for review is your call.
 
 ## Store listing tab
 
@@ -17,9 +17,9 @@ Save as draft only. Don't click "Submit for review" until screenshots and the pr
 
 **Small promo tile (440×280)** — optional; skip.
 
-**Official URL / Homepage URL** — leave empty until the GitHub repo exists.
+**Homepage URL** — https://joselu1sc.github.io/real-kudos-all/
 
-**Support URL** — leave empty until the GitHub repo exists.
+**Support URL** — https://github.com/joselu1sc/real-kudos-all/issues
 
 ## Privacy tab
 
@@ -44,8 +44,7 @@ Reads the user's own Strava Dashboard feed to find activities without the user's
 - I do not use or transfer user data for purposes that are unrelated to my item's single purpose
 - I do not use or transfer user data to determine creditworthiness or for lending purposes
 
-**Privacy policy URL** — leave empty until GitHub Pages is live
-(planned: https://joselu1sc.github.io/real-kudos-all/privacy-policy/).
+**Privacy policy URL** — https://joselu1sc.github.io/real-kudos-all/privacy-policy/
 
 ## Distribution tab
 

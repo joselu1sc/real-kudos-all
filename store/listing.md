@@ -57,4 +57,4 @@ to check kudo state and the kudo itself. No `host_permissions` are needed becaus
 - [x] Store logo 300×300: run `npm run icons` (writes `store/logo-300.png`)
 - [x] Screenshots 1280×800, PNG (fake names): `store/screenshots/` — made by `npm run screenshots`
 - [ ] Small promo tile 440×280 (Chrome, optional)
-- [ ] Privacy policy URL: publish `docs/` with GitHub Pages → https://joselu1sc.github.io/real-kudos-all/privacy-policy/
+- [x] Privacy policy URL: https://joselu1sc.github.io/real-kudos-all/privacy-policy/ (GitHub Pages from `docs/`)
